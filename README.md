@@ -28,6 +28,7 @@ This project performs customer segmentation using **RFM analysis** and **KMeans 
 ## 📸 Project Screenshots
 
 ### Model Evaluation
+https://github.com/Ishuz-data-Git/Customer-Segmentation-Kmeans/blob/main/screenshots/Screenshot%202025-12-15%20184719.png
 
 ### KMeans Clustering
 ---
